@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-en="Reusable gloves — Project Rescue Ocean">Gants réutilisables — Project Rescue Ocean</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="menu.js" defer></script>
+    <script src="language.js" defer></script>
+    <script src="cart.js" defer></script>
+  </head>
+  <body class="product-page">
+    <header>
+      <a class="brand" href="index.html"
+        ><img src="assets/Logo-pro-.svg" alt="Project Rescue Ocean"
+      /></a>
+      <nav aria-label="Navigation principale" data-en-aria-label="Main navigation">
+        <a href="index.html" data-en="Home">Accueil</a>
+        <a href="index.html" data-en="Shop">Boutique</a>
+        <a href="#" data-en="Our mission">Notre mission</a>
+        <a href="#" data-en="Impact">Impact</a>
+        <a href="#" data-en="FAQ">FAQ</a>
+      </nav>
+      <div class="header-actions">
+        <button
+          class="cart-mark"
+          type="button"
+          aria-label="Panier"
+          data-en-aria-label="Cart"
+          aria-haspopup="dialog"
+          aria-controls="cart-dialog"
+        >
+          <img src="assets/icon-bag.svg" alt="" />
+          <span class="cart-count" aria-hidden="true" hidden>0</span>
+        </button>
+        <span class="cart-announcement" role="status" aria-live="polite"></span>
+        <button
+          class="language-toggle"
+          type="button"
+          aria-label="Passer le site en anglais"
+          title="Passer le site en anglais"
+        >
+          <img src="assets/flag-fr.svg" alt="" />
+        </button>
+        <a class="donation" href="https://projectrescueocean.org/faire-don-association/" data-en="Donate">Faire un don</a>
+      </div>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label="Ouvrir le menu"
+        data-en-aria-label="Open menu"
+      >
+        <span></span><span></span><span></span>
+      </button>
+      <div class="mobile-menu" id="mobile-menu" hidden>
+        <nav aria-label="Menu mobile" data-en-aria-label="Mobile menu">
+          <a href="index.html" data-en="Home">Accueil</a>
+          <a href="index.html" data-en="Shop">Boutique</a>
+          <a href="#" data-en="Our mission">Notre mission</a>
+          <a href="#" data-en="Impact">Impact</a>
+          <a href="#" data-en="FAQ">FAQ</a>
+        </nav>
+      </div>
+    </header>
+
+    <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-title">
+      <div class="cart-dialog-content">
+        <div class="cart-dialog-header">
+          <h2 id="cart-title" data-en="Your cart">Votre panier</h2>
+          <button
+            class="cart-close"
+            type="button"
+            aria-label="Fermer le panier"
+            data-en-aria-label="Close cart"
+          >×</button>
+        </div>
+        <p class="cart-empty" data-en="Your cart is empty.">Votre panier est vide.</p>
+        <ul class="cart-items" aria-label="Articles dans le panier" data-en-aria-label="Items in cart" hidden></ul>
+        <div class="cart-total" hidden>
+          <span data-en="Total">Total</span>
+          <strong class="cart-total-amount"></strong>
+        </div>
+      </div>
+    </dialog>
+
+    <main>
+      <div class="crumb">
+        <a href="index.html" data-en="Shop">Boutique</a>　/　
+        <span data-en="Reusable gloves">Gants réutilisables</span>
+      </div>
+      <section class="detail">
+        <div class="detail-media">
+          <img
+            class="photo"
+            src="assets/Gants.svg"
+            alt="Gants réutilisables Project Rescue Ocean"
+            data-en-alt="Project Rescue Ocean reusable gloves"
+          />
+        </div>
+        <div>
+          <small data-en="NEW ARRIVAL">NOUVEAUTÉ</small>
+          <h1 data-en="REUSABLE GLOVES">GANTS RÉUTILISABLES</h1>
+          <h3 class="product-price">15,00 €</h3>
+          <p class="line"></p>
+          <button
+            class="add-to-cart"
+            type="button"
+            data-cart-add="assets/Gants.svg"
+            data-en="Add to cart"
+          >Ajouter au panier</button>
+          <h3 data-en="Description">Description</h3>
+          <p data-en="Even our protective gear can help protect the ocean. These washable, non-slip gloves are made from recycled fibers. They are provided when you sign up as a volunteer or at your first cleanup.">
+            Même nos gestes de protection peuvent protéger l’océan. Ces gants
+            lavables et antidérapants sont conçus en fibres recyclées. Ils sont
+            offerts à l’inscription comme bénévole ou au premier nettoyage.
+          </p>
+          <h3 data-en="Product details">Détails du produit</h3>
+          <p data-en="Recycled fibers&lt;br&gt;Washable and non-slip">
+            Fibres recyclées<br />Lavables et antidérapants
+          </p>
+        </div>
+      </section>
+      <section class="products tinted">
+        <h2 data-en="YOU MAY ALSO LIKE">VOUS POURRIEZ ÊTRE INTÉRESSÉ</h2>
+        <div class="grid">
+          <article class="card">
+            <img
+              class="thumb"
+              src="assets/Casquettes-coItieIres-avec-eItiquette-tricolore.webp"
+              alt="Casquette Project Rescue Ocean"
+              data-en-alt="Project Rescue Ocean cap"
+            />
+            <b data-en="OFFICIAL CAP&lt;br&gt;PROJECT RESCUE OCEAN">CASQUETTE OFFICIELLE<br />PROJECT RESCUE OCEAN</b>
+            <p class="description" data-en="Official Project Rescue Ocean cap.">
+              Casquette officielle Project Rescue Ocean.
+            </p>
+            <p>20,00 €</p>
+          </article>
+          <article class="card">
+            <img
+              class="thumb"
+              src="assets/8.webp"
+              alt="Gourde isotherme Project Rescue Ocean"
+              data-en-alt="Project Rescue Ocean insulated bottle"
+            />
+            <b data-en="INSULATED BOTTLE&lt;br&gt;PROJECT RESCUE OCEAN">GOURDE ISOTHERME<br />PROJECT RESCUE OCEAN</b>
+            <p class="description" data-en="Project Rescue Ocean insulated bottle.">Gourde isotherme Project Rescue Ocean.</p>
+            <p>20,00 €</p>
+          </article>
+          <article class="card">
+            <img
+              class="thumb"
+              src="assets/25-2.webp"
+              alt="Sac de collecte Project Rescue Ocean"
+              data-en-alt="Project Rescue Ocean collection bag"
+            />
+            <b data-en="JUTE COLLECTION BAG&lt;br&gt;PROJECT RESCUE OCEAN">SAC DE COLLECTE EN TOILE DE<br />JUTE PROJECT RESCUE OCEAN</b>
+            <p class="description" data-en="Project Rescue Ocean jute collection bag.">
+              Sac de collecte en toile de jute Project Rescue Ocean.
+            </p>
+            <p>5,00 €</p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer id="footer">
+      <div class="footer-brand">
+        <img src="assets/Logo-pro-.svg" alt="Project Rescue Ocean" />
+      </div>
+      <div class="foot-col">
+        <b data-en="CONTACT US">NOUS CONTACTER</b>
+        <a href="#" data-en="Our shop">Notre boutique</a>
+        <a href="#" data-en="FAQs">FAQS</a>
+      </div>
+      <div class="foot-col">
+        <b data-en="ABOUT US">À PROPOS</b>
+        <a href="#" data-en="Who we are">Qui nous sommes</a>
+        <a href="#" data-en="What we do">Ce que nous faisons</a>
+        <a href="#" data-en="Where we are">Où nous nous situons</a>
+        <a href="#" data-en="Recognition">Reconnaissance</a>
+      </div>
+      <div class="foot-col">
+        <b data-en="GET INVOLVED">AGIR AVEC NOUS</b>
+        <a href="#" data-en="Become an ambassador">Devenir ambassadeur</a>
+        <a href="#" data-en="Education &amp; certification programme">Programme éducatif &amp; certification</a>
+        <a href="#" data-en="Volunteering">Bénévolat</a>
+      </div>
+      <div class="foot-col">
+        <b data-en="MEMBERSHIP &amp; PARTNERSHIPS">ADHÉSION &amp; PARTENARIAT</b>
+        <a href="#" data-en="Membership">Adhésion</a>
+        <a href="#" data-en="Partnerships">Partenariat</a>
+        <a href="#" data-en="Our passion projects">Nos projets passion</a>
+        <b class="activities" data-en="NEWS">ACTUALITÉS</b>
+        <a href="#" data-en="All news">Toutes les actualités</a>
+        <a href="#" data-en="Cleanup activities">Les actions de dépollution</a>
+        <a href="#" data-en="Media &amp; Press">Média &amp; Presse</a>
+      </div>
+      <div class="footer-logos">
+        <div class="footer-socials" role="group" aria-label="Réseaux sociaux" data-en-aria-label="Social media">
+          <a
+            href="https://www.linkedin.com/company/association-project-rescue-ocean/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+            ><img src="assets/LinkedIn.svg" alt="LinkedIn"
+          /></a>
+          <a
+            href="https://www.instagram.com/project_rescue_ocean/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+            ><img src="assets/Instagram.svg" alt="Instagram"
+          /></a>
+          <a
+            href="https://www.facebook.com/projectrescueocean/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
+            ><img src="assets/Facebook.svg" alt="Facebook"
+          /></a>
+          <a
+            href="https://x.com/Prorescue_ocean"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="X"
+            ><img src="assets/X.svg" alt="X"
+          /></a>
+        </div>
+        <div
+          class="footer-partners"
+          role="group"
+          aria-label="Partenaires et engagements"
+          data-en-aria-label="Partners and commitments"
+        >
+          <img src="assets/1vertical-scaled.png.webp" alt="1% for the Planet" />
+          <img
+            src="assets/asso-interet-1.png.webp"
+            alt="Association d’intérêt général"
+            data-en-alt="Public benefit association"
+          />
+          <img
+            src="assets/Membre%20de%20l%E2%80%99UNESCO.svg"
+            alt="Membre de l’UNESCO"
+            data-en-alt="UNESCO member"
+          />
+        </div>
+      </div>
+      <p class="foot-bottom">
+        <span data-en="Created by MDS B1 and B2 | Legal notice | Privacy policy | Terms and conditions">Intégré par MDS B1 et B2 | Mentions Légales | Politique de
+        confidentialité | CGV</span>
+      </p>
+    </footer>
+  </body>
+</html>
