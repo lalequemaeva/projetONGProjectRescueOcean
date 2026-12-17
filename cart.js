@@ -23,11 +23,11 @@ if (
 
 const cartProducts = new Map([
   [
-    "assets/Gants.svg",
+    "assets/gloves.svg",
     { nameFr: "Gants réutilisables", nameEn: "Reusable gloves", priceCents: 1500 },
   ],
   [
-    "assets/kit enfant 1.png",
+    "assets/kids-kit.png",
     {
       nameFr: "Kit « Petit protecteur de l’océan »",
       nameEn: "Little Ocean Protector Kit",
@@ -35,7 +35,7 @@ const cartProducts = new Map([
     },
   ],
   [
-    "assets/planche_stickers_titre.png",
+    "assets/stickers.png",
     {
       nameFr: "Autocollants « Protégeons l’océan »",
       nameEn: "“Protect the Ocean” stickers",
@@ -43,7 +43,7 @@ const cartProducts = new Map([
     },
   ],
   [
-    "assets/8.webp",
+    "assets/bottle.webp",
     {
       nameFr: "Gourde isotherme Project Rescue Ocean",
       nameEn: "Project Rescue Ocean insulated bottle",
@@ -51,7 +51,7 @@ const cartProducts = new Map([
     },
   ],
   [
-    "assets/25-2.webp",
+    "assets/bag.webp",
     {
       nameFr: "Sac de collecte en toile de jute",
       nameEn: "Jute collection bag",
@@ -59,7 +59,7 @@ const cartProducts = new Map([
     },
   ],
   [
-    "assets/14-1.webp",
+    "assets/ashtray.webp",
     {
       nameFr: "Cendrier de poche Project Rescue Ocean",
       nameEn: "Project Rescue Ocean pocket ashtray",
@@ -67,7 +67,7 @@ const cartProducts = new Map([
     },
   ],
   [
-    "assets/41.webp",
+    "assets/book.webp",
     {
       nameFr: "Livre Ivy la sirène, le trésor des océans",
       nameEn: "Ivy the Mermaid: The Ocean Treasure",
@@ -75,7 +75,7 @@ const cartProducts = new Map([
     },
   ],
   [
-    "assets/01-cinq-stickers-officiels-decor-reference.webp",
+    "assets/sticker-pack.webp",
     {
       nameFr: "Pack stickers Project Rescue Ocean",
       nameEn: "Project Rescue Ocean sticker pack",
@@ -133,7 +133,7 @@ function getCartItemCount(cart) {
 function getCartProduct(productId) {
   const product =
     cartProducts.get(productId) ||
-    (productId.startsWith("assets/Casquettes-") ? capProduct : null);
+    (productId === "assets/cap.webp" ? capProduct : null);
   if (!product) {
     throw new Error(`Produit introuvable dans le panier : ${productId}`);
   }
